@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medeiros Labs Inovação Digital | SaaS, Agentes de IA, Blockchain e Cibersegurança</title>
+<meta name="description" content="Medeiros Labs Inovação Digital: plataformas SaaS, agentes autônomos de IA, blockchain e NFTs, aplicativos white label e perícia digital.">
+<link rel="canonical" href="https://medeiroslabsdigital.com.br/">
+<meta name="theme-color" content="#060911">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Medeiros Labs Inovação Digital">
+<meta property="og:description" content="Tecnologia própria para negócios que querem crescer: SaaS, agentes de IA, blockchain, apps e cibersegurança.">
+<meta property="og:url" content="https://medeiroslabsdigital.com.br/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233d5afe'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EMl%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Medeiros Labs Inovação Digital","url":"https://medeiroslabsdigital.com.br/","taxID":"44.607.634/0001-82","email":"andersonmedeiros@protonmail.com","telephone":"+55-14-99600-0884","founder":{"@type":"Person","name":"Anderson Medeiros"},"sameAs":["https://instagram.com/prof.andersonmedeiros","https://youtube.com/@profandersonmedeiros","https://facebook.com/profandersonmedeiros"]}
+</script>
+<style>
+:root{--bg:#060911;--bg2:#0a0f1d;--ink:#e8ecf8;--soft:#c9d2ee;--mute:#aab5d6;--dim:#8fa0c8;--blue:#3d5afe;--blue2:#7c94ff;--cyan:#22d3ee;--violet:#a78bfa;--green:#34d399;--line:rgba(124,148,255,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue2)}a:hover{color:#a9b8ff}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:#fff;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,6vw,104px) max(5vw,16px)}
+.h2{font-size:clamp(32px,4vw,48px);line-height:1.05}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 48px;margin-bottom:40px}
+.head p{max-width:460px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{color:#fff;background:linear-gradient(135deg,var(--blue),#2b8cff);box-shadow:0 10px 30px -8px rgba(61,90,254,.7)}.btn-p:hover{color:#fff}
+.btn-o{color:#fff;border:1px solid rgba(201,210,238,.35);background:rgba(255,255,255,.03)}.btn-o:hover{color:#fff;border-color:#fff}
+.btn-c{color:var(--bg);background:var(--cyan);box-shadow:0 0 20px rgba(34,211,238,.45)}.btn-c:hover{color:var(--bg)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+
+/* topo */
+.hero{position:relative;background-color:var(--bg);background-image:linear-gradient(rgba(124,148,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(124,148,255,.07) 1px,transparent 1px),radial-gradient(900px 500px at 78% 30%,rgba(61,90,254,.28),transparent 70%),radial-gradient(600px 400px at 10% 90%,rgba(34,211,238,.12),transparent 70%);background-size:48px 48px,48px 48px,auto,auto}
+header{position:sticky;top:0;z-index:20;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);background:rgba(6,9,17,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}.logo:hover{color:#fff}
+.mark{width:44px;height:44px;flex:none;border-radius:10px;display:grid;place-items:center;font:700 18px 'Space Grotesk',sans-serif;background:linear-gradient(135deg,var(--blue),var(--cyan));box-shadow:0 0 24px rgba(61,90,254,.55)}
+.logo b{font:700 20px/1.1 'Space Grotesk',sans-serif;display:block}
+.logo small{font:400 13px 'JetBrains Mono',monospace;color:var(--dim)}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){color:var(--soft);text-decoration:none;padding:10px 0}.menu a:not(.btn):hover{color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:#fff;cursor:pointer}
+@media(max-width:820px){.burger{display:grid;place-items:center}.menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px max(5vw,16px) 20px;background:rgba(6,9,17,.97);border-bottom:1px solid var(--line)}.menu.open{display:flex}.menu a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}.menu .btn{margin-top:14px}}
+.hero-in{display:flex;flex-wrap:wrap;align-items:center;gap:48px 56px;padding:clamp(40px,6vw,96px) 0}
+.hero-tx{flex:1 1 460px;display:flex;flex-direction:column;gap:24px}
+.pill{align-self:flex-start;font-size:14px;color:var(--cyan);padding:6px 12px;border:1px solid rgba(34,211,238,.35);border-radius:999px;background:rgba(34,211,238,.06)}
+h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+.lead{font-size:18px;color:var(--mute);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.term{flex:1 1 440px;border-radius:14px;border:1px solid rgba(124,148,255,.3);background:rgba(10,15,30,.85);box-shadow:0 0 0 1px rgba(61,90,254,.15),0 40px 80px -30px rgba(61,90,254,.6);overflow:hidden}
+.term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid rgba(124,148,255,.18);background:rgba(255,255,255,.02);font-size:13px;color:var(--dim)}
+.dot{width:12px;height:12px;border-radius:50%}
+.term-bar .t{margin-left:10px}
+.term-body{position:relative;padding:20px;font-size:14px;line-height:1.9;overflow-x:auto;white-space:nowrap}
+.term-body .row{display:flex;gap:12px}
+.term-body .nm{width:15ch;flex:none;font-weight:500}
+.sweep{position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(34,211,238,.06),transparent);pointer-events:none;animation:sweep 6s linear infinite}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(6,9,17,.7);padding:22px max(5vw,16px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 32px}
+.stats b{display:block;font:700 34px/1.1 'Space Grotesk',sans-serif;color:#fff}
+.stats span{color:var(--dim);font-size:14px}
+
+/* produtos */
+.grid-p{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:16px;padding:26px;border-radius:14px;background:linear-gradient(180deg,rgba(20,28,52,.9),rgba(11,16,30,.9));border:1px solid rgba(124,148,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.el{width:76px;height:76px;flex:none;border-radius:12px;display:flex;flex-direction:column;justify-content:space-between;padding:8px 10px;border:1px solid var(--c);box-shadow:0 0 22px -4px var(--c);background:rgba(255,255,255,.02)}
+.el i{font:normal 11px 'JetBrains Mono',monospace;color:var(--dim)}
+.el b{font:700 32px/1 'Space Grotesk',sans-serif;color:var(--c)}
+.tag{font-size:13px;color:var(--soft);padding:5px 10px;border-radius:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);white-space:nowrap}
+.card h3{font-size:24px;line-height:1.15}
+.kind{color:var(--dim);font-size:15px}
+.card p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.chips span{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(124,148,255,.1);color:var(--soft);border:1px solid rgba(124,148,255,.2)}
+.card-next{border:1px dashed rgba(34,211,238,.45);background:rgba(34,211,238,.04);justify-content:center}
+.card-next a{color:var(--cyan);font-weight:600;text-decoration:none;padding:10px 0;align-self:flex-start}
+.note{margin-top:20px;font-size:14px;color:var(--dim)}
+
+/* serviços */
+#servicos{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat{display:flex;flex-wrap:wrap;gap:32px 48px;padding:clamp(24px,3vw,40px);border-radius:16px;margin-bottom:22px;border:1px solid var(--fc);background:radial-gradient(600px 300px at var(--fx) 0%,var(--fg),transparent 70%),rgba(255,255,255,.025);box-shadow:0 0 40px -12px var(--fc)}
+.feat.ai{--fc:rgba(34,211,238,.45);--fg:rgba(34,211,238,.16);--fx:100%;--k:var(--cyan)}
+.feat.bc{--fc:rgba(167,139,250,.5);--fg:rgba(167,139,250,.18);--fx:0%;--k:var(--violet);flex-wrap:wrap-reverse}
+.feat-tx{flex:1 1 380px;display:flex;flex-direction:column;gap:16px}
+.feat-tx .pill{color:var(--k);border-color:var(--fc);background:transparent;font-size:13px}
+.feat h3{font-size:clamp(26px,3vw,36px);line-height:1.1}
+.feat p{font-size:17px;color:var(--soft)}
+.feat .chips{margin-top:0}
+.feat .chips span{background:color-mix(in srgb,var(--k) 12%,transparent);border-color:var(--fc);color:#eef2ff}
+.code{flex:1 1 380px;align-self:center;border-radius:12px;border:1px solid var(--fc);background:#070b16;overflow:hidden}
+.code-bar{padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--dim)}
+.code-body{padding:16px 18px;font-size:13px;line-height:1.95;color:var(--soft);overflow-x:auto;white-space:nowrap}
+.i1{padding-left:2ch}.i2{padding-left:4ch}
+.grid-s{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px;margin-top:4px}
+.svc{padding:26px;display:flex;flex-direction:column;gap:14px;border-radius:14px;background:rgba(255,255,255,.025);border:1px solid var(--line)}
+.ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(61,90,254,.14);border:1px solid rgba(61,90,254,.4)}
+.svc h3{font-size:21px;line-height:1.15}
+.svc p{color:var(--mute)}
+.steps-t{font-size:24px;margin:48px 0 22px}
+.steps{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px}
+.steps li{display:flex;flex-direction:column;gap:8px;padding-top:16px;border-top:2px solid var(--cyan)}
+.steps .k{font-size:13px;color:var(--cyan)}
+.steps b{font:700 20px 'Space Grotesk',sans-serif;color:#fff}
+.steps span:last-child{color:var(--mute)}
+
+/* sobre */
+.split{display:flex;flex-wrap:wrap;gap:40px 64px}
+.split>div{flex:1 1 380px}
+.about{display:flex;flex-direction:column;gap:20px}
+.about p{font-size:17px;color:var(--soft)}
+.json{align-self:flex-start;border-radius:14px;border:1px solid rgba(124,148,255,.25);background:rgba(10,15,30,.9);overflow:hidden}
+.json .code-body{font-size:14px;line-height:1.9;white-space:normal}
+.json .code-body div{white-space:nowrap}
+.k1{color:var(--blue2)}.s1{color:var(--green)}
+
+/* contato */
+.cta{display:flex;flex-wrap:wrap;gap:40px 56px;padding:clamp(28px,4vw,56px);border-radius:20px;border:1px solid rgba(124,148,255,.3);background:radial-gradient(700px 400px at 0% 0%,rgba(61,90,254,.35),transparent 70%),radial-gradient(600px 400px at 100% 100%,rgba(34,211,238,.2),transparent 70%),#0b1122}
+.cta>div{flex:1 1 340px;display:flex;flex-direction:column;gap:20px}
+.cta h2{font-size:clamp(32px,4vw,52px);line-height:1.05}
+.cta>div>p{font-size:18px;color:var(--soft)}
+.links{display:flex;flex-direction:column;gap:10px}
+.links a{color:var(--soft);overflow-wrap:anywhere}.links a.z{color:var(--cyan);font-weight:600}
+form{flex:1 1 380px;display:flex;flex-direction:column;gap:16px;padding:26px;border-radius:14px;background:rgba(6,9,17,.75);border:1px solid rgba(124,148,255,.22)}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;padding:12px 14px;color:#fff;background:#0d1426;border:1px solid #2a3660;border-radius:8px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+textarea{resize:vertical}
+.send{font:inherit;font-weight:600;font-size:16px;min-height:50px;border:0;border-radius:10px;color:var(--bg);background:linear-gradient(135deg,var(--cyan),#3d8bff);box-shadow:0 10px 30px -10px rgba(34,211,238,.7);cursor:pointer}
+.err{color:#ffb4a8;font-size:14px;min-height:1em}
+footer{border-top:1px solid var(--line);color:var(--dim);padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer strong{color:#fff}
+@media(max-width:600px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stats b{font-size:26px}.term-body{font-size:12px;padding:16px 14px}.term-body .nm{width:14ch}.term-body .row{gap:8px}.code-body{font-size:12px}.card{padding:22px}.feat{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cur,.sweep{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="hero" id="topo">
+<header>
+<nav class="wrap">
+<a class="logo" href="#topo" aria-label="Medeiros Labs, início"><span class="mark">Ml</span><span><b>Medeiros Labs</b><small>inovação digital</small></span></a>
+<button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="menu" id="menu">
+<a href="#solucoes">Soluções</a>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+<a class="btn btn-c" href="https://wa.me/5514996000884" target="_blank" rel="noopener">Falar no WhatsApp</a>
+</div>
+</nav>
+</header>
+
+<section class="wrap hero-in" style="padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw)">
+<div class="hero-tx">
+<span class="pill mono">SaaS · Agentes de IA · Blockchain · Cibersegurança</span>
+<h1>Tecnologia própria para negócios que querem crescer</h1>
+<p class="lead">Criamos plataformas SaaS, agentes autônomos de IA, soluções em blockchain e NFTs, aplicativos white label e cibersegurança, do primeiro protótipo ao sistema em produção.</p>
+<div class="ctas"><a class="btn btn-p" href="#solucoes">Ver soluções</a><a class="btn btn-o" href="#contato">Pedir orçamento</a></div>
+</div>
+<div class="term mono" aria-label="Terminal com os produtos da Medeiros Labs">
+<div class="term-bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="t">medeiros-labs — produtos</span></div>
+<div class="term-body">
+<div class="sweep" aria-hidden="true"></div>
+<div style="color:var(--dim)"><span style="color:var(--cyan)">$</span> medeiros-labs status</div>
+<div class="row"><span style="color:var(--green)">✓</span><span class="nm" style="color:#7c94ff">EngajaVoto</span><span style="color:var(--mute)">campanhas eleitorais</span></div>
+<div class="row"><span style="color:var(--green)">✓</span><span class="nm" style="color:#ff7a45">OnDaqui</span><span style="color:var(--mute)">mobilidade white label</span></div>
+<div class="row"><span style="color:var(--green)">✓</span><span class="nm" style="color:#f0b45a">Meu Marceneiro</span><span style="color:var(--mute)">SaaS para marcenarias</span></div>
+<div class="row"><span style="color:var(--green)">✓</span><span class="nm" style="color:#34d399">OráculoInvest</span><span style="color:var(--mute)">robôs de negociação</span></div>
+<div class="row"><span style="color:var(--green)">✓</span><span class="nm" style="color:#19c3b2">VigiaCiber</span><span style="color:var(--mute)">perícia digital</span></div>
+<div style="margin-top:6px"><span style="color:var(--cyan)">&gt;</span> pronto para o seu projeto<span class="cur" style="color:var(--cyan)">▋</span></div>
+</div>
+</div>
+</section>
+
+<div class="stats"><div class="wrap">
+<div><b>30 anos</b><span>programando</span></div>
+<div><b>5</b><span>produtos próprios</span></div>
+<div><b>Agentes</b><span>autônomos de IA</span></div>
+<div><b>Blockchain</b><span>e NFTs</span></div>
+<div><b>Perícia</b><span>cibernética</span></div>
+</div></div>
+</div>
+
+<main>
+<section class="band" id="solucoes"><div class="wrap">
+<div class="head"><h2 class="h2" style="max-width:640px">Cinco produtos nascidos no laboratório</h2><p>Cada solução resolve uma dor real de um setor, com cobrança recorrente, painel de gestão e suporte direto com quem desenvolveu.</p></div>
+<div class="grid-p">
+<article class="card" style="--c:#7c94ff"><div class="card-top"><div class="el"><i>01</i><b>Ev</b></div><span class="tag mono">pré-venda</span></div><div><h3>EngajaVoto</h3><span class="kind">campanhas eleitorais</span></div><p>Plataforma para candidatos e equipes organizarem a campanha em quatro níveis (candidato, coordenador, subcoordenador e liderança), com mapas de votação do TSE, análises, monitoramento de redes e atendimento integrado.</p><div class="chips"><span>Geo-Insights TSE</span><span>Painéis por nível</span><span>Monitoramento social</span></div></article>
+<article class="card" style="--c:#ff7a45"><div class="card-top"><div class="el"><i>02</i><b>Od</b></div><span class="tag mono">licença por cidade</span></div><div><h3>OnDaqui</h3><span class="kind">mobilidade white label</span></div><p>App de corridas, entregas e motorista particular licenciado por cidade, com a marca do licenciado. Daqui eu vou.</p><div class="chips"><span>Car e Moto</span><span>Entrega e Frete</span><span>Mulher, Pet, Executivo</span><span>Prefeitura</span><span>Escola</span></div></article>
+<article class="card" style="--c:#f0b45a"><div class="card-top"><div class="el"><i>03</i><b>Mm</b></div><span class="tag mono">14 dias grátis</span></div><div><h3>Meu Marceneiro</h3><span class="kind">SaaS para marcenarias</span></div><p>Projeto de móveis planejados, lista de peças de MDF, plano de corte, fita de borda, furação parametrizada, orçamento e gestão da oficina em um só lugar.</p><div class="chips"><span>Plano de corte</span><span>Orçamento em PDF</span><span>Visão Inteligente IA</span></div></article>
+<article class="card" style="--c:#34d399"><div class="card-top"><div class="el"><i>04</i><b>Oi</b></div><span class="tag mono">a partir de R$ 49,90</span></div><div><h3>OráculoInvest</h3><span class="kind">robôs de negociação</span></div><p>Robôs e sinais por assinatura mensal. Cada cliente opera com as próprias chaves de API da corretora, sem entregar o dinheiro a terceiros.</p><div class="chips"><span>Sinais R$ 49,90</span><span>Pro R$ 99,90</span><span>Elite R$ 199,90</span></div></article>
+<article class="card" style="--c:#19c3b2"><div class="card-top"><div class="el"><i>05</i><b>Vc</b></div><span class="tag mono">vigiaciber.com.br</span></div><div><h3>VigiaCiber</h3><span class="kind">perícia digital</span></div><p>Recuperação de contas de redes sociais, investigação de golpes e análise de evidências digitais, com dossiê técnico ao final de cada caso.</p><div class="chips"><span>Recuperação de contas</span><span>Golpes</span><span>Dossiê pericial</span></div></article>
+<article class="card card-next"><span class="mono" style="font-size:13px;color:var(--cyan)">06 · próximo</span><h3>O seu sistema</h3><p>Tem uma ideia de produto ou um processo que precisa virar software? Desenhamos e construímos com você.</p><a href="#contato">Conversar sobre o projeto →</a></article>
+</div>
+<p class="note">OráculoInvest: operações no mercado financeiro envolvem risco e resultados passados não garantem resultados futuros.</p>
+</div></section>
+
+<section class="band" id="servicos"><div class="wrap">
+<h2 class="h2" style="max-width:720px;margin-bottom:40px">Também construímos a sua ideia</h2>
+
+<div class="feat ai">
+<div class="feat-tx">
+<span class="pill mono">destaque</span>
+<h3>Agentes autônomos de IA</h3>
+<p>Criamos agentes que trabalham sozinhos 24 horas: atendem clientes no WhatsApp, qualificam contatos, consultam sistemas, executam tarefas e avisam a equipe quando precisam de uma pessoa. Usamos OpenClaw e outros frameworks de agentes, rodando na sua VPS ou na nuvem.</p>
+<div class="chips"><span>OpenClaw</span><span>Atendimento no WhatsApp</span><span>Automação de tarefas</span><span>Integração com APIs</span><span>Multiagentes</span></div>
+</div>
+<div class="code mono">
+<div class="code-bar">agente-atendimento.log · exemplo</div>
+<div class="code-body">
+<div><span style="color:var(--cyan)">$</span> openclaw agent run atendimento</div>
+<div><span style="color:var(--dim)">[09:12]</span> nova mensagem no WhatsApp</div>
+<div><span style="color:var(--dim)">[09:12]</span> lendo histórico e catálogo</div>
+<div><span style="color:var(--dim)">[09:13]</span> resposta enviada ao cliente</div>
+<div><span style="color:var(--dim)">[09:13]</span> contato registrado no CRM</div>
+<div><span style="color:var(--green)">✓</span> tarefa concluída · aguardando próxima<span class="cur" style="color:var(--cyan)">▋</span></div>
+</div>
+</div>
+</div>
+
+<div class="feat bc">
+<div class="code mono">
+<div class="code-bar">CertificadoNFT.sol · exemplo</div>
+<div class="code-body">
+<div style="color:var(--dim)">// certificado digital verificável</div>
+<div><span style="color:var(--violet)">contract</span> CertificadoNFT <span style="color:var(--violet)">is</span> ERC721 {</div>
+<div class="i1"><span style="color:var(--violet)">function</span> <span style="color:var(--cyan)">emitir</span>(address dono, string uri)</div>
+<div class="i2">external onlyOwner {</div>
+<div class="i2">_safeMint(dono, ++totalEmitido);</div>
+<div class="i2">_setTokenURI(totalEmitido, uri);</div>
+<div class="i1">}</div>
+<div>}</div>
+<div><span style="color:var(--green)">✓</span> contrato publicado · token #1 emitido<span class="cur" style="color:var(--violet)">▋</span></div>
+</div>
+</div>
+<div class="feat-tx">
+<span class="pill mono">web3</span>
+<h3>Blockchain e criação de NFTs</h3>
+<p>Criamos coleções de NFTs, contratos inteligentes e tokens para artistas, eventos e empresas: colecionáveis, ingressos, certificados com autenticidade verificável e programas de fidelidade. Desenvolvemos nas redes Ethereum e Polygon, do contrato à página de mint, com integração de carteiras digitais.</p>
+<div class="chips"><span>Ethereum</span><span>Polygon</span><span>Coleções de NFT</span><span>Contratos inteligentes</span><span>Tokens</span><span>Ingressos e certificados</span><span>Página de mint</span><span>Carteiras digitais</span></div>
+</div>
+</div>
+
+<div class="grid-s">
+<div class="svc"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c94ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span><h3>Sistemas sob medida</h3><p>Plataformas web, painéis e integrações em Python e JavaScript, entregues por fases.</p></div>
+<div class="svc"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c94ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM11 18h2"/></svg></span><h3>Apps e white label</h3><p>Aplicativos com a sua marca e modelos de licenciamento para revender tecnologia.</p></div>
+<div class="svc"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c94ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></span><h3>IA aplicada</h3><p>Leitura de imagens e documentos, análise de dados e assistentes treinados no seu negócio.</p></div>
+<div class="svc"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7c94ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3zM9 12l2 2 4-4"/></svg></span><h3>Cibersegurança e perícia</h3><p>Investigação digital, recuperação de contas e orientação para pessoas e empresas.</p></div>
+</div>
+
+<h3 class="steps-t">Como trabalhamos</h3>
+<ol class="steps">
+<li><span class="k mono">fase 1</span><b>Diagnóstico</b><span>Entendemos a dor, o público e como o produto vai gerar receita.</span></li>
+<li><span class="k mono">fase 2</span><b>Protótipo</b><span>Telas navegáveis para validar a ideia antes de investir no código.</span></li>
+<li><span class="k mono">fase 3</span><b>Desenvolvimento</b><span>Entregas curtas, testadas, com dados reais e sem botões de enfeite.</span></li>
+<li><span class="k mono">fase 4</span><b>Produção e suporte</b><span>Hospedagem, cobrança recorrente e evolução contínua.</span></li>
+</ol>
+</div></section>
+
+<section class="band" id="sobre"><div class="wrap split">
+<div class="about">
+<h2 class="h2">Quem está por trás do laboratório</h2>
+<p>A Medeiros Labs é a empresa de tecnologia de <strong style="color:#fff">Anderson Medeiros</strong>, que programa desde os 12 anos, quando começou em dBase e Clipper num 486 com disquetes. Hoje desenvolve em Python e JavaScript e é especialista em Blockchain.</p>
+<p>Técnico em Análise e Desenvolvimento de Sistemas, cursa Engenharia de Software e Computação e é pós-graduado em Inteligência Artificial e em Perícia Cibernética. Pedagogo e coach, traduz tecnologia em linguagem simples para quem vai usá-la.</p>
+</div>
+<div class="json mono">
+<div class="code-bar">stack.json</div>
+<div class="code-body">
+<div>{</div>
+<div class="i1"><span class="k1">"linguagens"</span>: [<span class="s1">"Python"</span>, <span class="s1">"JavaScript"</span>, <span class="s1">"TypeScript"</span>],</div>
+<div class="i1"><span class="k1">"web"</span>: [<span class="s1">"React"</span>, <span class="s1">"Node.js"</span>, <span class="s1">"FastAPI"</span>],</div>
+<div class="i1"><span class="k1">"mobile"</span>: [<span class="s1">"React Native"</span>],</div>
+<div class="i1"><span class="k1">"dados"</span>: [<span class="s1">"PostgreSQL"</span>, <span class="s1">"Supabase"</span>],</div>
+<div class="i1"><span class="k1">"agentes"</span>: [<span class="s1">"OpenClaw"</span>, <span class="s1">"multiagentes"</span>],</div>
+<div class="i1"><span class="k1">"especialidades"</span>: [<span class="s1">"IA"</span>, <span class="s1">"Blockchain"</span>, <span class="s1">"NFTs"</span>, <span class="s1">"Smart contracts"</span>, <span class="s1">"Ethereum"</span>, <span class="s1">"Polygon"</span>, <span class="s1">"Perícia digital"</span>]</div>
+<div>}</div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="contato" style="padding-top:0"><div class="wrap cta">
+<div>
+<h2>Vamos tirar seu projeto do papel?</h2>
+<p>Conte o que você precisa. Respondemos com um diagnóstico e uma proposta por fases.</p>
+<div class="links">
+<a class="z" href="https://wa.me/5514996000884" target="_blank" rel="noopener">WhatsApp (14) 99600-0884</a>
+<a href="mailto:andersonmedeiros@protonmail.com">andersonmedeiros@protonmail.com</a>
+<a href="https://instagram.com/prof.andersonmedeiros" target="_blank" rel="noopener">Instagram @prof.andersonmedeiros</a>
+<a href="https://youtube.com/@profandersonmedeiros" target="_blank" rel="noopener">YouTube @profandersonmedeiros</a>
+</div>
+</div>
+<form id="form" novalidate>
+<label for="f-nome">Nome<input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required></label>
+<label for="f-zap">WhatsApp<input id="f-zap" name="zap" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000"></label>
+<label for="f-int">Interesse<select id="f-int" name="interesse"><option>EngajaVoto</option><option>OnDaqui</option><option>Meu Marceneiro</option><option>OráculoInvest</option><option>VigiaCiber</option><option>Agentes de IA</option><option>Blockchain e NFTs</option><option>Sistema sob medida</option></select></label>
+<label for="f-msg">Mensagem<textarea id="f-msg" name="msg" rows="4" placeholder="Conte um pouco do seu projeto"></textarea></label>
+<p class="err" id="err" role="alert"></p>
+<button class="send" type="submit">Enviar pelo WhatsApp</button>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span><strong>Medeiros Labs Inovação Digital</strong> · CNPJ 44.607.634/0001-82</span>
+<span>medeiroslabsdigital.com.br · © <span id="ano">2026</span> Medeiros Labs. Todos os direitos reservados.</span>
+</div></footer>
+
+<script>
+{
+  const b = document.getElementById('burger'), m = document.getElementById('menu');
+  b.addEventListener('click', () => { const o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+  m.addEventListener('click', e => { if (e.target.closest('a')) { m.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  const f = document.getElementById('form'), err = document.getElementById('err');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const nome = v('f-nome');
+    if (!nome) { err.textContent = 'Digite seu nome para continuar.'; document.getElementById('f-nome').focus(); return; }
+    err.textContent = '';
+    const linhas = [
+      'Olá! Vim pelo site da Medeiros Labs.',
+      'Nome: ' + nome,
+      'Interesse: ' + v('f-int')
+    ];
+    if (v('f-zap')) linhas.push('WhatsApp: ' + v('f-zap'));
+    if (v('f-msg')) linhas.push('Mensagem: ' + v('f-msg'));
+    const url = 'https://wa.me/5514996000884?text=' + encodeURIComponent(linhas.join('\n'));
+    const w = window.open(url, '_blank', 'noopener');
+    if (!w) location.href = url;
+  });
+}
+</script>
+</body>
+</html>
